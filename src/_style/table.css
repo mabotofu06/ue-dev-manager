@@ -1,0 +1,31 @@
+table {
+    &.ticket-table {
+        border-collapse: collapse;
+        width: 1700px;
+        .no {
+            width: 5px;
+        }
+        .title {
+            width: 500px;
+        }
+        .status {
+            width: 120px;
+        }
+        .progress,
+        .priority,
+        .due-to {
+            width: 20px;
+        }
+        .updated,
+        .created {
+            width: 160px;
+        }
+        td {
+            background-color: #0f1724;
+        }
+        tr:hover{
+            cursor: pointer;
+            background-color: #32415a;
+        }
+    }
+}
